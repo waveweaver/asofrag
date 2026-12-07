@@ -1,6 +1,8 @@
 # asofrag
 
-[![CI](https://github.com/SlateGitOrg/asofrag/actions/workflows/ci.yml/badge.svg)](https://github.com/SlateGitOrg/asofrag/actions/workflows/ci.yml)
+> **About this fork.** This is a fork of [SlateGitOrg/asofrag](https://github.com/SlateGitOrg/asofrag), MIT-licensed, by SlateGit. The code, tests and results below are the upstream project's work; this fork changes only this note, the CI badge and the repository links. See the commit history for authorship.
+
+[![CI](https://github.com/waveweaver/asofrag/actions/workflows/ci.yml/badge.svg)](https://github.com/waveweaver/asofrag/actions/workflows/ci.yml)
 
 ![asofrag](assets/hero.png)
 
